@@ -4,9 +4,9 @@ html{scroll-behavior:smooth}
 body{font-family:Inter,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.5}
 a{text-decoration:none;color:inherit}
 .topbar{background:#08a9df;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:7px 18px}
-.header{height:76px;background:#fff;display:flex;align-items:center;padding:0 5%;gap:30px;position:sticky;top:0;z-index:20;box-shadow:0 2px 16px #0b246014}
-.logo{display:flex;align-items:center;gap:8px;min-width:240px;color:#0a2571;font-size:18px}
-.logo-mark{font-size:29px}.logo small{display:block;font-size:8px;letter-spacing:.5px;color:#677}
+.header{height:76px;background:linear-gradient(110deg,#020a20 0%,#07194b 54%,#0b3ea5 100%);color:#fff;display:flex;align-items:center;padding:0 5%;gap:30px;position:sticky;top:0;z-index:20;box-shadow:0 2px 16px #0b246014}
+.logo{display:flex;align-items:center;gap:8px;min-width:240px;color:#fff;font-size:18px}
+.logo-mark{font-size:29px}.logo small{display:block;font-size:8px;letter-spacing:.5px;color:rgb(245, 250, 250)}
 .header nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600;margin-left:auto}
 .header nav a:hover{color:var(--blue)}
 .nav-btn,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;font-weight:700;transition:.2s}
@@ -55,4 +55,8 @@ footer{background:#f3f7fd;text-align:center;padding:30px 5%;color:#09215e}.foote
 @media(max-width:600px){
  .topbar{font-size:10px}.header{height:64px}.header nav{top:64px}.hero-copy{padding-top:48px}.hero h1{font-size:37px}.hero p{font-size:14px}.hero-visual{min-height:330px}.hero-card{position:absolute;width:205px;padding:15px;top:18px}.hero-card h3{font-size:12px}.hero-card b{font-size:11px}.hero-card small{font-size:9px}.compatibility{flex-wrap:wrap;gap:10px}
  section{padding:55px 5%}.section-heading h2{font-size:29px}.feature-strip{grid-template-columns:1fr 1fr}.steps,.product-grid,.feature-grid{grid-template-columns:1fr}.brand-row{grid-template-columns:repeat(2,1fr)}.topic-grid{grid-template-columns:1fr 1fr}.ready{margin:20px 5%;padding:22px;flex-direction:column;gap:20px;align-items:flex-start}.footer-benefits{flex-direction:column;gap:13px;align-items:center}.footer-links{flex-wrap:wrap;gap:12px}
+}
+
+small{
+    color: #fff;
 }

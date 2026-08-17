@@ -56,7 +56,3 @@ footer{background:#f3f7fd;text-align:center;padding:30px 5%;color:#09215e}.foote
  .topbar{font-size:10px}.header{height:64px}.header nav{top:64px}.hero-copy{padding-top:48px}.hero h1{font-size:37px}.hero p{font-size:14px}.hero-visual{min-height:330px}.hero-card{position:absolute;width:205px;padding:15px;top:18px}.hero-card h3{font-size:12px}.hero-card b{font-size:11px}.hero-card small{font-size:9px}.compatibility{flex-wrap:wrap;gap:10px}
  section{padding:55px 5%}.section-heading h2{font-size:29px}.feature-strip{grid-template-columns:1fr 1fr}.steps,.product-grid,.feature-grid{grid-template-columns:1fr}.brand-row{grid-template-columns:repeat(2,1fr)}.topic-grid{grid-template-columns:1fr 1fr}.ready{margin:20px 5%;padding:22px;flex-direction:column;gap:20px;align-items:flex-start}.footer-benefits{flex-direction:column;gap:13px;align-items:center}.footer-links{flex-wrap:wrap;gap:12px}
 }
-
-small{
-    color: #fff;
-}
